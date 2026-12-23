@@ -1,0 +1,51 @@
+EarPilot
+Copyright (c) 2026 KIMovchanin. All rights reserved.
+
+УСЛОВИЯ ИСПОЛЬЗОВАНИЯ
+
+Исключительные права на оригинальный код, интерфейс и документацию
+EarPilot сохраняются за правообладателем.
+
+Любое использование этих материалов допускается только на основании
+отдельного письменного договора с правообладателем и в пределах,
+прямо установленных этим договором. В частности, до заключения такого
+договора запрещены сборка, установка, запуск, копирование, изменение,
+создание производных работ, включение в другие продукты, публикация,
+распространение, предоставление доступа третьим лицам и использование
+для оказания услуг. Ограничения действуют как для коммерческих,
+так и для личных, учебных и иных некоммерческих целей.
+
+Открытый доступ к репозиторию не предоставляет лицензии на использование
+программы. Сохраняются права, которые нельзя ограничить по применимому
+законодательству, и права, прямо предоставленные условиями платформы
+GitHub, включая просмотр публичного репозитория и создание его форка
+на GitHub в предусмотренных этими условиями пределах.
+
+Настоящие условия распространяются только на материалы правообладателя.
+Сторонние библиотеки, модели, системные голоса и их документация
+регулируются собственными лицензиями. Сведения о них приведены
+в THIRD-PARTY.txt.
+
+Для заключения договора обратитесь к владельцу репозитория
+https://github.com/KIMovchanin/EarPilot-Releases.
+
+TERMS OF USE
+
+All rights to the original code, interface and documentation of
+EarPilot are reserved by the copyright holder.
+
+Any use requires a separate prior written agreement with the copyright
+holder and is permitted only within its express scope. Without such an
+agreement, you may not build, install, run, copy, modify, create derivative
+works of, integrate, publish, distribute, sublicense, make available to
+third parties or provide services using these materials. This restriction
+applies to commercial, private, educational and other noncommercial uses.
+
+Public access does not grant a license to use the software. These terms
+do not limit rights that cannot be restricted by applicable law or rights
+expressly granted under GitHub's terms, including viewing and forking
+a public repository on GitHub within the scope of those terms.
+
+Third-party components and materials retain their own licenses.
+See THIRD-PARTY.txt. For licensing inquiries, contact the repository
+owner at https://github.com/KIMovchanin/EarPilot-Releases.

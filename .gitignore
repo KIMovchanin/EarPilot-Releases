@@ -1,0 +1,13 @@
+# Only the public distribution and its presentation belong in this repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/THIRD-PARTY.txt
+!/EarPilot.exe
+!/media/
+!/media/lesson-en.png
+!/media/lesson-ru.png
+!/media/subtitles-en.png
+!/media/subtitles-ru.png
