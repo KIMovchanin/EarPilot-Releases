@@ -1,4 +1,4 @@
-# Only the public distribution and its presentation belong in this repository.
+# Only public distribution files belong here.
 *
 !/.gitignore
 !/.gitattributes
@@ -6,8 +6,14 @@
 !/LICENSE
 !/THIRD-PARTY.txt
 !/EarPilot.exe
+!/EarPilot-arm64.apk
+!/catalog.json
 !/media/
 !/media/lesson-en.png
 !/media/lesson-ru.png
 !/media/subtitles-en.png
 !/media/subtitles-ru.png
+!/media/phone-en.png
+!/media/phone-ru.png
+!/media/subphone-en.png
+!/media/subphone-ru.png
